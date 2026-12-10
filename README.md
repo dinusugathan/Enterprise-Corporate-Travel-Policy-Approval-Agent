@@ -2,6 +2,23 @@
 
 A portfolio implementation with two fictional corporate tenants, seven employee scales, state-specific billing registration checks, and a manager approval workflow. Policy evaluation returns a decision and the applicable fare cap. SQLite persists pending requests and commits a manager decision only once.
 
+## Desktop walkthrough
+
+These recordings show the local applications running with fictional data. Each screenshot pair shows the workspace before and after an action.
+
+### Corporate policy approval
+
+[![Screenshot of Corporate policy approval](media/policy-result.png)](media/policy-result.png)
+
+[Watch the narrated MP4](https://raw.githubusercontent.com/dinusugathan/Enterprise-Corporate-Travel-Policy-Approval-Agent/main/media/policy.mp4) · [Starting screen](media/policy-start.png) · [Result screen](media/policy-result.png)
+
+To run the desktop interface, install PyQt5 in your Python environment and launch it from this directory. Each window starts with a fresh sample session.
+
+```sh
+python -m pip install PyQt5
+python desktop.py
+```
+
 ## Run locally
 
 Python 3.10 or newer. The CLI and tests use the standard library.
